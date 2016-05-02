@@ -5,3 +5,8 @@ Welcome to the Notes wiki!
 \theta
 
 ```
+
+
+$$
+\theta
+$$
